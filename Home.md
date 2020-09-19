@@ -2,7 +2,7 @@
 <img src="https://github.com/sampgo/sampgo/blob/master/img/GTASAGOMP_Stylesheet_condensed@2x.png?raw=true"/>
 </p>
 
-<p align="center">Welcome to the **sampgo wiki**!</p>
+<p align="center">Welcome to the <strong>sampgo wiki<strong>!</p>
 <p align="center">You will be able to find all documented natives, callbacks and other methods here.</p>
 
 ## Getting Started
