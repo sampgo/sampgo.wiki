@@ -1,0 +1,1 @@
+sampgo is a SDK that allows you to write gomodes (aka gamemodes) for SAMP, but written in Go instead.
