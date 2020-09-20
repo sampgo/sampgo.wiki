@@ -9,6 +9,10 @@
 * [What is sampgo?](https://github.com/sampgo/sampgo/wiki/What-is-sampgo%3F)
 * [Writing your first gomode](https://github.com/sampgo/sampgo/wiki/Writing-your-first-gomode)
 
+## Server
+* Setting up a Windows server
+* Setting up a Linux server
+
 ## Scripting
 * Scripting Natives
 * [Scripting Callbacks](https://github.com/sampgo/sampgo/wiki/Callbacks)
