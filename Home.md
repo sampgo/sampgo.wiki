@@ -11,7 +11,7 @@
 
 ## Server
 * Setting up a Windows server
-* Setting up a Linux server
+* [Setting up a Linux server](https://github.com/sampgo/sampgo/wiki/Setting-up-a-Linux-server)
 
 ## Scripting
 * Scripting Natives
