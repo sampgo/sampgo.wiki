@@ -2,7 +2,7 @@
 
 - [goModeInit](https://github.com/sampgo/sampgo/wiki/goModeInit)
 - [goModeExit](https://github.com/sampgo/sampgo/wiki/goModeExit)
-- playerConnect
+- [playerConnect](https://github.com/sampgo/sampgo/wiki/playerConnect)
 - playerDisconnect
 - playerSpawn
 - playerDeath
