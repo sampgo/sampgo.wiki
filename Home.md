@@ -11,7 +11,7 @@
 
 ## Scripting
 * Scripting Natives
-* Scripting Callbacks
+* [Scripting Callbacks](https://github.com/sampgo/sampgo/wiki/Callbacks)
 
 ## Special Mentions
 
