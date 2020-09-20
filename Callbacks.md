@@ -1,3 +1,5 @@
+### sampgo callbacks
+
 - goModeInit
 - goModeExit
 - playerConnect
