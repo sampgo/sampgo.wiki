@@ -1,0 +1,1 @@
+&copy; devlexander 2020. all rights reserved.
