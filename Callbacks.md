@@ -9,7 +9,7 @@
 - vehicleSpawn
 - vehicleDeath
 - playerText
-- playerCommandText
+- [playerCommandText](https://github.com/sampgo/sampgo/wiki/playerCommandText)
 - playerRequestClass
 - playerEnterVehicle
 - playerExitVehicle
