@@ -1,1 +1,1 @@
-&copy; devlexander 2020. all rights reserved.
+&copy; devlexander 2021. all rights reserved.
