@@ -71,365 +71,365 @@
 - [x] GetActorPos
 - [x] SetActorFacingAngle
 - [x] GetActorFacingAngle
-- [ ] SetActorHealth
-- [ ] GetActorHealth
-- [ ] SetActorInvulnerable
-- [ ] IsActorInvulnerable
-- [ ] IsValidActor
+- [x] SetActorHealth
+- [x] GetActorHealth
+- [x] SetActorInvulnerable
+- [x] IsActorInvulnerable
+- [x] IsValidActor
 - [x] IsValidVehicle
 - [x] GetVehicleDistanceFromPoint
 - [x] CreateVehicle
 - [x] DestroyVehicle
-- [ ] IsVehicleStreamedIn
-- [ ] GetVehiclePos
-- [ ] SetVehiclePos
-- [ ] GetVehicleZAngle
-- [ ] GetVehicleRotationQuat
-- [ ] SetVehicleZAngle
-- [ ] SetVehicleParamsForPlayer
-- [ ] ManualVehicleEngineAndLights
-- [ ] SetVehicleParamsEx
-- [ ] GetVehicleParamsEx
-- [ ] GetVehicleParamsSirenState
-- [ ] SetVehicleParamsCarDoors
-- [ ] GetVehicleParamsCarDoors
-- [ ] SetVehicleParamsCarWindows
-- [ ] GetVehicleParamsCarWindows
-- [ ] SetVehicleToRespawn
-- [ ] LinkVehicleToInterior
-- [ ] AddVehicleComponent
-- [ ] RemoveVehicleComponent
-- [ ] ChangeVehicleColor
-- [ ] ChangeVehiclePaintjob
-- [ ] SetVehicleHealth
-- [ ] GetVehicleHealth
-- [ ] AttachTrailerToVehicle
-- [ ] DetachTrailerFromVehicle
-- [ ] IsTrailerAttachedToVehicle
-- [ ] GetVehicleTrailer
-- [ ] SetVehicleNumberPlate
-- [ ] GetVehicleModel
-- [ ] GetVehicleComponentInSlot
-- [ ] GetVehicleComponentType
-- [ ] RepairVehicle
-- [ ] GetVehicleVelocity
-- [ ] SetVehicleVelocity
-- [ ] SetVehicleAngularVelocity
-- [ ] GetVehicleDamageStatus
-- [ ] UpdateVehicleDamageStatus
-- [ ] SetVehicleVirtualWorld
-- [ ] GetVehicleVirtualWorld
-- [ ] GetVehicleModelInfo
+- [x] IsVehicleStreamedIn
+- [x] GetVehiclePos
+- [x] SetVehiclePos
+- [x] GetVehicleZAngle
+- [x] GetVehicleRotationQuat
+- [x] SetVehicleZAngle
+- [x] SetVehicleParamsForPlayer
+- [x] ManualVehicleEngineAndLights
+- [x] SetVehicleParamsEx
+- [x] GetVehicleParamsEx
+- [x] GetVehicleParamsSirenState
+- [x] SetVehicleParamsCarDoors
+- [x] GetVehicleParamsCarDoors
+- [x] SetVehicleParamsCarWindows
+- [x] GetVehicleParamsCarWindows
+- [x] SetVehicleToRespawn
+- [x] LinkVehicleToInterior
+- [x] AddVehicleComponent
+- [x] RemoveVehicleComponent
+- [x] ChangeVehicleColor
+- [x] ChangeVehiclePaintjob
+- [x] SetVehicleHealth
+- [x] GetVehicleHealth
+- [x] AttachTrailerToVehicle
+- [x] DetachTrailerFromVehicle
+- [x] IsTrailerAttachedToVehicle
+- [x] GetVehicleTrailer
+- [x] SetVehicleNumberPlate
+- [x] GetVehicleModel
+- [x] GetVehicleComponentInSlot
+- [x] GetVehicleComponentType
+- [x] RepairVehicle
+- [x] GetVehicleVelocity
+- [x] SetVehicleVelocity
+- [x] SetVehicleAngularVelocity
+- [x] GetVehicleDamageStatus
+- [x] UpdateVehicleDamageStatus
+- [x] SetVehicleVirtualWorld
+- [x] GetVehicleVirtualWorld
+- [x] GetVehicleModelInfo
 - [x] SendClientMessage
 - [x] SendClientMessageToAll
-- [ ] SendDeathMessage
-- [ ] SendDeathMessageToPlayer
-- [ ] GameTextForAll
-- [ ] GameTextForPlayer
-- [ ] GetTickCount
-- [ ] GetMaxPlayers
-- [ ] VectorSize
-- [ ] GetPlayerPoolSize
-- [ ] GetVehiclePoolSize
-- [ ] GetActorPoolSize
-- [ ] SetGameModeText
-- [ ] SetTeamCount
-- [ ] AddPlayerClass
-- [ ] AddPlayerClassEx
-- [ ] AddStaticVehicle
-- [ ] AddStaticVehicleEx
-- [ ] AddStaticPickup
-- [ ] CreatePickup
-- [ ] DestroyPickup
-- [ ] ShowNameTags
-- [ ] ShowPlayerMarkers
-- [ ] GameModeExit
-- [ ] SetWorldTime
-- [ ] GetWeaponName
-- [ ] EnableTirePopping
-- [ ] EnableVehicleFriendlyFire
-- [ ] AllowInteriorWeapons
-- [ ] SetWeather
-- [ ] SetGravity
-- [ ] GetGravity
-- [ ] AllowAdminTeleport
-- [ ] SetDeathDropAmount
-- [ ] CreateExplosion
-- [ ] EnableZoneNames
-- [ ] UsePlayerPedAnims
-- [ ] DisableInteriorEnterExits
-- [ ] SetNameTagDrawDistance
-- [ ] DisableNameTagLOS
-- [ ] LimitGlobalChatRadius
-- [ ] LimitPlayerMarkerRadius
-- [ ] ConnectNPC
-- [ ] IsPlayerNPC
-- [ ] IsPlayerAdmin
-- [ ] Kick
-- [ ] Ban
-- [ ] BanEx
-- [ ] SendRconCommand
-- [ ] GetPlayerNetworkStats
-- [ ] GetNetworkStats
-- [ ] GetPlayerVersion
-- [ ] BlockIPAddress
-- [ ] UnBlockIPAddress
-- [ ] GetServerVarAsString
-- [ ] GetServerVarAsInt
-- [ ] GetServerVarAsBool
-- [ ] GetConsoleVarAsString
-- [ ] GetConsoleVarAsInt
-- [ ] GetConsoleVarAsBool
-- [ ] GetServerTickRate
-- [ ] NetStats_GetConnectedTime
-- [ ] NetStats_MessagesReceived
-- [ ] NetStats_BytesReceived
-- [ ] NetStats_MessagesSent
-- [ ] NetStats_BytesSent
-- [ ] NetStats_MessagesRecvPerSecond
-- [ ] NetStats_PacketLossPercent
-- [ ] NetStats_ConnectionStatus
-- [ ] NetStats_GetIpPort
-- [ ] CreateMenu
-- [ ] DestroyMenu
-- [ ] AddMenuItem
-- [ ] SetMenuColumnHeader
-- [ ] ShowMenuForPlayer
-- [ ] HideMenuForPlayer
-- [ ] IsValidMenu
-- [ ] DisableMenu
-- [ ] DisableMenuRow
-- [ ] GetPlayerMenu
-- [ ] TextDrawCreate
-- [ ] TextDrawDestroy
-- [ ] TextDrawLetterSize
-- [ ] TextDrawTextSize
-- [ ] TextDrawAlignment
-- [ ] TextDrawColor
-- [ ] TextDrawUseBox
-- [ ] TextDrawBoxColor
-- [ ] TextDrawSetShadow
-- [ ] TextDrawSetOutline
-- [ ] TextDrawBackgroundColor
-- [ ] TextDrawFont
-- [ ] TextDrawSetProportional
-- [ ] TextDrawSetSelectable
-- [ ] TextDrawShowForPlayer
-- [ ] TextDrawHideForPlayer
-- [ ] TextDrawShowForAll
-- [ ] TextDrawHideForAll
-- [ ] TextDrawSetString
-- [ ] TextDrawSetPreviewModel
-- [ ] TextDrawSetPreviewRot
-- [ ] TextDrawSetPreviewVehCol
-- [ ] SelectTextDraw
-- [ ] CancelSelectTextDraw
-- [ ] GangZoneCreate
-- [ ] GangZoneDestroy
-- [ ] GangZoneShowForPlayer
-- [ ] GangZoneShowForAll
-- [ ] GangZoneHideForPlayer
-- [ ] GangZoneHideForAll
-- [ ] GangZoneFlashForPlayer
-- [ ] GangZoneFlashForAll
-- [ ] GangZoneStopFlashForPlayer
-- [ ] GangZoneStopFlashForAll
-- [ ] Create3DTextLabel
-- [ ] Delete3DTextLabel
-- [ ] Attach3DTextLabelToPlayer
-- [ ] Attach3DTextLabelToVehicle
-- [ ] Update3DTextLabelText
-- [ ] CreatePlayer3DTextLabel
-- [ ] DeletePlayer3DTextLabel
-- [ ] UpdatePlayer3DTextLabelText
-- [ ] ShowPlayerDialog
-- [ ] Gpci
-- [ ] AddCharModel
-- [ ] AddSimpleModel
-- [ ] AddSimpleModelTimed
-- [ ] FindModelFileNameFromCRC
-- [ ] FindTextureFileNameFromCRC
-- [ ] RedirectDownload
-- [ ] CreateObject
-- [ ] AttachObjectToVehicle
-- [ ] AttachObjectToObject
-- [ ] AttachObjectToPlayer
-- [ ] SetObjectPos
-- [ ] GetObjectPos
-- [ ] SetObjectRot
-- [ ] GetObjectRot
-- [ ] GetObjectModel
-- [ ] SetObjectNoCameraCol
-- [ ] IsValidObject
-- [ ] DestroyObject
-- [ ] MoveObject
-- [ ] StopObject
-- [ ] IsObjectMoving
-- [ ] EditObject
-- [ ] EditPlayerObject
-- [ ] SelectObject
-- [ ] CancelEdit
-- [ ] CreatePlayerObject
-- [ ] AttachPlayerObjectToPlayer
-- [ ] AttachPlayerObjectToVehicle
-- [ ] SetPlayerObjectPos
-- [ ] GetPlayerObjectPos
-- [ ] SetPlayerObjectRot
-- [ ] GetPlayerObjectRot
-- [ ] GetPlayerObjectModel
-- [ ] SetPlayerObjectNoCameraCol
-- [ ] IsValidPlayerObject
-- [ ] DestroyPlayerObject
-- [ ] MovePlayerObject
-- [ ] StopPlayerObject
-- [ ] IsPlayerObjectMoving
-- [ ] SetObjectMaterial
-- [ ] SetPlayerObjectMaterial
-- [ ] SetObjectMaterialText
-- [ ] SetPlayerObjectMaterialText
-- [ ] SetObjectsDefaultCameraCol
-- [ ] SetSpawnInfo
+- [x] SendDeathMessage
+- [x] SendDeathMessageToPlayer
+- [x] GameTextForAll
+- [x] GameTextForPlayer
+- [x] GetTickCount
+- [x] GetMaxPlayers
+- [x] VectorSize
+- [x] GetPlayerPoolSize
+- [x] GetVehiclePoolSize
+- [x] GetActorPoolSize
+- [x] SetGameModeText
+- [x] SetTeamCount
+- [x] AddPlayerClass
+- [x] AddPlayerClassEx
+- [x] AddStaticVehicle
+- [x] AddStaticVehicleEx
+- [x] AddStaticPickup
+- [x] CreatePickup
+- [x] DestroyPickup
+- [x] ShowNameTags
+- [x] ShowPlayerMarkers
+- [x] GameModeExit
+- [x] SetWorldTime
+- [x] GetWeaponName
+- [x] EnableTirePopping
+- [x] EnableVehicleFriendlyFire
+- [x] AllowInteriorWeapons
+- [x] SetWeather
+- [x] SetGravity
+- [x] GetGravity
+- [x] AllowAdminTeleport
+- [x] SetDeathDropAmount
+- [x] CreateExplosion
+- [x] EnableZoneNames
+- [x] UsePlayerPedAnims
+- [x] DisableInteriorEnterExits
+- [x] SetNameTagDrawDistance
+- [x] DisableNameTagLOS
+- [x] LimitGlobalChatRadius
+- [x] LimitPlayerMarkerRadius
+- [x] ConnectNPC
+- [x] IsPlayerNPC
+- [x] IsPlayerAdmin
+- [x] Kick
+- [x] Ban
+- [x] BanEx
+- [x] SendRconCommand
+- [x] GetPlayerNetworkStats
+- [x] GetNetworkStats
+- [x] GetPlayerVersion
+- [x] BlockIPAddress
+- [x] UnBlockIPAddress
+- [x] GetServerVarAsString
+- [x] GetServerVarAsInt
+- [x] GetServerVarAsBool
+- [x] GetConsoleVarAsString
+- [x] GetConsoleVarAsInt
+- [x] GetConsoleVarAsBool
+- [x] GetServerTickRate
+- [x] NetStats_GetConnectedTime
+- [x] NetStats_MessagesReceived
+- [x] NetStats_BytesReceived
+- [x] NetStats_MessagesSent
+- [x] NetStats_BytesSent
+- [x] NetStats_MessagesRecvPerSecond
+- [x] NetStats_PacketLossPercent
+- [x] NetStats_ConnectionStatus
+- [x] NetStats_GetIpPort
+- [x] CreateMenu
+- [x] DestroyMenu
+- [x] AddMenuItem
+- [x] SetMenuColumnHeader
+- [x] ShowMenuForPlayer
+- [x] HideMenuForPlayer
+- [x] IsValidMenu
+- [x] DisableMenu
+- [x] DisableMenuRow
+- [x] GetPlayerMenu
+- [x] TextDrawCreate
+- [x] TextDrawDestroy
+- [x] TextDrawLetterSize
+- [x] TextDrawTextSize
+- [x] TextDrawAlignment
+- [x] TextDrawColor
+- [x] TextDrawUseBox
+- [x] TextDrawBoxColor
+- [x] TextDrawSetShadow
+- [x] TextDrawSetOutline
+- [x] TextDrawBackgroundColor
+- [x] TextDrawFont
+- [x] TextDrawSetProportional
+- [x] TextDrawSetSelectable
+- [x] TextDrawShowForPlayer
+- [x] TextDrawHideForPlayer
+- [x] TextDrawShowForAll
+- [x] TextDrawHideForAll
+- [x] TextDrawSetString
+- [x] TextDrawSetPreviewModel
+- [x] TextDrawSetPreviewRot
+- [x] TextDrawSetPreviewVehCol
+- [x] SelectTextDraw
+- [x] CancelSelectTextDraw
+- [x] GangZoneCreate
+- [x] GangZoneDestroy
+- [x] GangZoneShowForPlayer
+- [x] GangZoneShowForAll
+- [x] GangZoneHideForPlayer
+- [x] GangZoneHideForAll
+- [x] GangZoneFlashForPlayer
+- [x] GangZoneFlashForAll
+- [x] GangZoneStopFlashForPlayer
+- [x] GangZoneStopFlashForAll
+- [x] Create3DTextLabel
+- [x] Delete3DTextLabel
+- [x] Attach3DTextLabelToPlayer
+- [x] Attach3DTextLabelToVehicle
+- [x] Update3DTextLabelText
+- [x] CreatePlayer3DTextLabel
+- [x] DeletePlayer3DTextLabel
+- [x] UpdatePlayer3DTextLabelText
+- [x] ShowPlayerDialog
+- [x] Gpci
+- [x] AddCharModel
+- [x] AddSimpleModel
+- [x] AddSimpleModelTimed
+- [x] FindModelFileNameFromCRC
+- [x] FindTextureFileNameFromCRC
+- [x] RedirectDownload
+- [x] CreateObject
+- [x] AttachObjectToVehicle
+- [x] AttachObjectToObject
+- [x] AttachObjectToPlayer
+- [x] SetObjectPos
+- [x] GetObjectPos
+- [x] SetObjectRot
+- [x] GetObjectRot
+- [x] GetObjectModel
+- [x] SetObjectNoCameraCol
+- [x] IsValidObject
+- [x] DestroyObject
+- [x] MoveObject
+- [x] StopObject
+- [x] IsObjectMoving
+- [x] EditObject
+- [x] EditPlayerObject
+- [x] SelectObject
+- [x] CancelEdit
+- [x] CreatePlayerObject
+- [x] AttachPlayerObjectToPlayer
+- [x] AttachPlayerObjectToVehicle
+- [x] SetPlayerObjectPos
+- [x] GetPlayerObjectPos
+- [x] SetPlayerObjectRot
+- [x] GetPlayerObjectRot
+- [x] GetPlayerObjectModel
+- [x] SetPlayerObjectNoCameraCol
+- [x] IsValidPlayerObject
+- [x] DestroyPlayerObject
+- [x] MovePlayerObject
+- [x] StopPlayerObject
+- [x] IsPlayerObjectMoving
+- [x] SetObjectMaterial
+- [x] SetPlayerObjectMaterial
+- [x] SetObjectMaterialText
+- [x] SetPlayerObjectMaterialText
+- [x] SetObjectsDefaultCameraCol
+- [x] SetSpawnInfo
 - [x] SpawnPlayer
 - [x] SetPlayerPos
-- [ ] SetPlayerPosFindZ
+- [x] SetPlayerPosFindZ
 - [x] GetPlayerPos
 - [x] SetPlayerFacingAngle
 - [x] GetPlayerFacingAngle
 - [x] IsPlayerInRangeOfPoint
-- [ ] GetPlayerDistanceFromPoint
-- [ ] IsPlayerStreamedIn
-- [ ] SetPlayerInterior
-- [ ] GetPlayerInterior
-- [ ] SetPlayerHealth
-- [ ] GetPlayerHealth
-- [ ] SetPlayerArmour
-- [ ] GetPlayerArmour
-- [ ] SetPlayerAmmo
-- [ ] GetPlayerAmmo
-- [ ] GetPlayerWeaponState
-- [ ] GetPlayerTargetPlayer
-- [ ] GetPlayerTargetActor
-- [ ] SetPlayerTeam
-- [ ] GetPlayerTeam
-- [ ] SetPlayerScore
-- [ ] GetPlayerScore
-- [ ] GetPlayerDrunkLevel
-- [ ] SetPlayerDrunkLevel
-- [ ] SetPlayerColor
-- [ ] GetPlayerColor
-- [ ] SetPlayerSkin
-- [ ] GetPlayerSkin
-- [ ] GivePlayerWeapon
-- [ ] ResetPlayerWeapons
-- [ ] SetPlayerArmedWeapon
-- [ ] GetPlayerWeaponData
-- [ ] GivePlayerMoney
-- [ ] ResetPlayerMoney
-- [ ] SetPlayerName
-- [ ] GetPlayerMoney
-- [ ] GetPlayerState
-- [ ] GetPlayerIp
-- [ ] GetPlayerPing
-- [ ] GetPlayerWeapon
-- [ ] GetPlayerKeys
-- [ ] GetPlayerName
-- [ ] SetPlayerTime
-- [ ] GetPlayerTime
-- [ ] TogglePlayerClock
-- [ ] SetPlayerWeather
-- [ ] ForceClassSelection
-- [ ] SetPlayerWantedLevel
-- [ ] GetPlayerWantedLevel
-- [ ] SetPlayerFightingStyle
-- [ ] GetPlayerFightingStyle
-- [ ] SetPlayerVelocity
-- [ ] GetPlayerVelocity
-- [ ] PlayCrimeReportForPlayer
-- [ ] PlayAudioStreamForPlayer
-- [ ] StopAudioStreamForPlayer
-- [ ] SetPlayerShopName
-- [ ] SetPlayerSkillLevel
-- [ ] GetPlayerSurfingVehicleID
-- [ ] GetPlayerSurfingObjectID
-- [ ] RemoveBuildingForPlayer
-- [ ] GetPlayerLastShotVectors
-- [ ] SetPlayerAttachedObject
-- [ ] RemovePlayerAttachedObject
-- [ ] IsPlayerAttachedObjectSlotUsed
-- [ ] EditAttachedObject
-- [ ] CreatePlayerTextDraw
-- [ ] PlayerTextDrawDestroy
-- [ ] PlayerTextDrawLetterSize
-- [ ] PlayerTextDrawTextSize
-- [ ] PlayerTextDrawAlignment
-- [ ] PlayerTextDrawColor
-- [ ] PlayerTextDrawUseBox
-- [ ] PlayerTextDrawBoxColor
-- [ ] PlayerTextDrawSetShadow
-- [ ] PlayerTextDrawSetOutline
-- [ ] PlayerTextDrawBackgroundColor
-- [ ] PlayerTextDrawFont
-- [ ] PlayerTextDrawSetProportional
-- [ ] PlayerTextDrawSetSelectable
-- [ ] PlayerTextDrawShow
-- [ ] PlayerTextDrawHide
-- [ ] PlayerTextDrawSetString
-- [ ] PlayerTextDrawSetPreviewModel
-- [ ] PlayerTextDrawSetPreviewRot
-- [ ] PlayerTextDrawSetPreviewVehCol
-- [ ] SetPlayerChatBubble
-- [ ] PutPlayerInVehicle
-- [ ] GetPlayerVehicleID
-- [ ] GetPlayerVehicleSeat
-- [ ] RemovePlayerFromVehicle
-- [ ] TogglePlayerControllable
-- [ ] PlayerPlaySound
-- [ ] ApplyAnimation
-- [ ] ClearAnimations
-- [ ] GetPlayerAnimationIndex
-- [ ] GetAnimationName
-- [ ] GetPlayerSpecialAction
-- [ ] SetPlayerSpecialAction
-- [ ] DisableRemoteVehicleCollisions
-- [ ] SetPlayerCheckpoint
-- [ ] DisablePlayerCheckpoint
-- [ ] SetPlayerRaceCheckpoint
-- [ ] DisablePlayerRaceCheckpoint
-- [ ] SetPlayerWorldBounds
-- [ ] SetPlayerMarkerForPlayer
-- [ ] ShowPlayerNameTagForPlayer
-- [ ] SetPlayerMapIcon
-- [ ] RemovePlayerMapIcon
-- [ ] AllowPlayerTeleport
-- [ ] SetPlayerCameraPos
-- [ ] SetPlayerCameraLookAt
-- [ ] SetCameraBehindPlayer
-- [ ] GetPlayerCameraPos
-- [ ] GetPlayerCameraFrontVector
-- [ ] GetPlayerCameraMode
-- [ ] EnablePlayerCameraTarget
-- [ ] GetPlayerCameraTargetObject
-- [ ] GetPlayerCameraTargetVehicle
-- [ ] GetPlayerCameraTargetPlayer
-- [ ] GetPlayerCameraTargetActor
-- [ ] GetPlayerCameraAspectRatio
-- [ ] GetPlayerCameraZoom
-- [ ] AttachCameraToObject
-- [ ] AttachCameraToPlayerObject
-- [ ] InterpolateCameraPos
-- [ ] InterpolateCameraLookAt
-- [ ] IsPlayerConnected
-- [ ] IsPlayerInVehicle
-- [ ] IsPlayerInAnyVehicle
-- [ ] IsPlayerInCheckpoint
-- [ ] IsPlayerInRaceCheckpoint
-- [ ] SetPlayerVirtualWorld
-- [ ] GetPlayerVirtualWorld
-- [ ] EnableStuntBonusForPlayer
-- [ ] EnableStuntBonusForAll
-- [ ] TogglePlayerSpectating
-- [ ] PlayerSpectatePlayer
-- [ ] PlayerSpectateVehicle
-- [ ] StartRecordingPlayerData
-- [ ] StopRecordingPlayerData
-- [ ] CreateExplosionForPlayer
+- [x] GetPlayerDistanceFromPoint
+- [x] IsPlayerStreamedIn
+- [x] SetPlayerInterior
+- [x] GetPlayerInterior
+- [x] SetPlayerHealth
+- [x] GetPlayerHealth
+- [x] SetPlayerArmour
+- [x] GetPlayerArmour
+- [x] SetPlayerAmmo
+- [x] GetPlayerAmmo
+- [x] GetPlayerWeaponState
+- [x] GetPlayerTargetPlayer
+- [x] GetPlayerTargetActor
+- [x] SetPlayerTeam
+- [x] GetPlayerTeam
+- [x] SetPlayerScore
+- [x] GetPlayerScore
+- [x] GetPlayerDrunkLevel
+- [x] SetPlayerDrunkLevel
+- [x] SetPlayerColor
+- [x] GetPlayerColor
+- [x] SetPlayerSkin
+- [x] GetPlayerSkin
+- [x] GivePlayerWeapon
+- [x] ResetPlayerWeapons
+- [x] SetPlayerArmedWeapon
+- [x] GetPlayerWeaponData
+- [x] GivePlayerMoney
+- [x] ResetPlayerMoney
+- [x] SetPlayerName
+- [x] GetPlayerMoney
+- [x] GetPlayerState
+- [x] GetPlayerIp
+- [x] GetPlayerPing
+- [x] GetPlayerWeapon
+- [x] GetPlayerKeys
+- [x] GetPlayerName
+- [x] SetPlayerTime
+- [x] GetPlayerTime
+- [x] TogglePlayerClock
+- [x] SetPlayerWeather
+- [x] ForceClassSelection
+- [x] SetPlayerWantedLevel
+- [x] GetPlayerWantedLevel
+- [x] SetPlayerFightingStyle
+- [x] GetPlayerFightingStyle
+- [x] SetPlayerVelocity
+- [x] GetPlayerVelocity
+- [x] PlayCrimeReportForPlayer
+- [x] PlayAudioStreamForPlayer
+- [x] StopAudioStreamForPlayer
+- [x] SetPlayerShopName
+- [x] SetPlayerSkillLevel
+- [x] GetPlayerSurfingVehicleID
+- [x] GetPlayerSurfingObjectID
+- [x] RemoveBuildingForPlayer
+- [x] GetPlayerLastShotVectors
+- [x] SetPlayerAttachedObject
+- [x] RemovePlayerAttachedObject
+- [x] IsPlayerAttachedObjectSlotUsed
+- [x] EditAttachedObject
+- [x] CreatePlayerTextDraw
+- [x] PlayerTextDrawDestroy
+- [x] PlayerTextDrawLetterSize
+- [x] PlayerTextDrawTextSize
+- [x] PlayerTextDrawAlignment
+- [x] PlayerTextDrawColor
+- [x] PlayerTextDrawUseBox
+- [x] PlayerTextDrawBoxColor
+- [x] PlayerTextDrawSetShadow
+- [x] PlayerTextDrawSetOutline
+- [x] PlayerTextDrawBackgroundColor
+- [x] PlayerTextDrawFont
+- [x] PlayerTextDrawSetProportional
+- [x] PlayerTextDrawSetSelectable
+- [x] PlayerTextDrawShow
+- [x] PlayerTextDrawHide
+- [x] PlayerTextDrawSetString
+- [x] PlayerTextDrawSetPreviewModel
+- [x] PlayerTextDrawSetPreviewRot
+- [x] PlayerTextDrawSetPreviewVehCol
+- [x] SetPlayerChatBubble
+- [x] PutPlayerInVehicle
+- [x] GetPlayerVehicleID
+- [x] GetPlayerVehicleSeat
+- [x] RemovePlayerFromVehicle
+- [x] TogglePlayerControllable
+- [x] PlayerPlaySound
+- [x] ApplyAnimation
+- [x] ClearAnimations
+- [x] GetPlayerAnimationIndex
+- [x] GetAnimationName
+- [x] GetPlayerSpecialAction
+- [x] SetPlayerSpecialAction
+- [x] DisableRemoteVehicleCollisions
+- [x] SetPlayerCheckpoint
+- [x] DisablePlayerCheckpoint
+- [x] SetPlayerRaceCheckpoint
+- [x] DisablePlayerRaceCheckpoint
+- [x] SetPlayerWorldBounds
+- [x] SetPlayerMarkerForPlayer
+- [x] ShowPlayerNameTagForPlayer
+- [x] SetPlayerMapIcon
+- [x] RemovePlayerMapIcon
+- [x] AllowPlayerTeleport
+- [x] SetPlayerCameraPos
+- [x] SetPlayerCameraLookAt
+- [x] SetCameraBehindPlayer
+- [x] GetPlayerCameraPos
+- [x] GetPlayerCameraFrontVector
+- [x] GetPlayerCameraMode
+- [x] EnablePlayerCameraTarget
+- [x] GetPlayerCameraTargetObject
+- [x] GetPlayerCameraTargetVehicle
+- [x] GetPlayerCameraTargetPlayer
+- [x] GetPlayerCameraTargetActor
+- [x] GetPlayerCameraAspectRatio
+- [x] GetPlayerCameraZoom
+- [x] AttachCameraToObject
+- [x] AttachCameraToPlayerObject
+- [x] InterpolateCameraPos
+- [x] InterpolateCameraLookAt
+- [x] IsPlayerConnected
+- [x] IsPlayerInVehicle
+- [x] IsPlayerInAnyVehicle
+- [x] IsPlayerInCheckpoint
+- [x] IsPlayerInRaceCheckpoint
+- [x] SetPlayerVirtualWorld
+- [x] GetPlayerVirtualWorld
+- [x] EnableStuntBonusForPlayer
+- [x] EnableStuntBonusForAll
+- [x] TogglePlayerSpectating
+- [x] PlayerSpectatePlayer
+- [x] PlayerSpectateVehicle
+- [x] StartRecordingPlayerData
+- [x] StopRecordingPlayerData
+- [x] CreateExplosionForPlayer
